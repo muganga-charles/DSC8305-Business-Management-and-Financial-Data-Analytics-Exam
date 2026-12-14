@@ -1,0 +1,2237 @@
+{
+ "qc": {
+  "customer_duplicate_rows": 0,
+  "customer_duplicate_ids": 0,
+  "transaction_duplicate_rows": 0,
+  "transaction_duplicate_ids": 0,
+  "transaction_duplicates_ignoring_id": 0,
+  "monthly_duplicate_branch_months": 0,
+  "revenue_identity_failures": 0,
+  "cogs_identity_failures": 0,
+  "gross_profit_identity_failures": 0,
+  "negative_gross_profit_transactions": 302,
+  "fraud_flags": 77,
+  "credit_transactions": 1056,
+  "defaults": 100,
+  "non_credit_with_days_past_due": 0,
+  "spending_at_floor_30000": 8,
+  "tenure_at_cap_96": 8,
+  "tenure_longer_than_adult_life": 54,
+  "iqr_outliers_Age": 0,
+  "iqr_outliers_Customer_Tenure_Months": 30,
+  "iqr_outliers_Visits_Per_Month": 14,
+  "iqr_outliers_Average_Monthly_Spending_UGX": 4,
+  "iqr_outliers_Quantity": 49,
+  "iqr_outliers_Sales_Revenue_UGX": 683,
+  "monthly_operating_profit_max_gap": 1,
+  "opex_components_share": 0.82,
+  "monthly_vs_annual_revenue_max_gap": 0,
+  "transaction_revenue_share_of_branch_revenue_pct": 6.3
+ },
+ "neg_gp": {
+  "n": 302,
+  "mean_disc_rate_neg": 0.24105993377483448,
+  "mean_disc_rate_all": 0.10700706666666668,
+  "loss_ugx": -1149302
+ },
+ "integration": {
+  "customers": 800,
+  "matched_customers": 800,
+  "transactions": 6000,
+  "matched_txn": 6000,
+  "txn_per_customer_mean": 7.5,
+  "txn_per_customer_min": 1,
+  "txn_per_customer_max": 17,
+  "multi_branch_customers_pct": 99.125,
+  "location_matches_main_branch_pct": 24.5,
+  "spearman_reported_spend_vs_txn_revenue": 0.0120236381269725,
+  "p": 0.73418763488268
+ },
+ "by_type": [
+  {
+   "Customer_Type": "Occasional",
+   "n": 278,
+   "mean_spend": 132594.0108,
+   "median_spend": 132316.5,
+   "visits": 3.1835,
+   "satisfaction": 3.8524,
+   "churn_rate": 0.259
+  },
+  {
+   "Customer_Type": "Regular",
+   "n": 383,
+   "mean_spend": 138762.7415,
+   "median_spend": 138500.0,
+   "visits": 3.2376,
+   "satisfaction": 3.8191,
+   "churn_rate": 0.188
+  },
+  {
+   "Customer_Type": "Premium",
+   "n": 139,
+   "mean_spend": 177309.3022,
+   "median_spend": 169864.0,
+   "visits": 3.5971,
+   "satisfaction": 4.0376,
+   "churn_rate": 0.1942
+  }
+ ],
+ "by_loyalty": [
+  {
+   "Loyalty_Member": "No",
+   "n": 464,
+   "mean_spend": 131317.7931,
+   "churn_rate": 0.2716,
+   "satisfaction": 3.8184
+  },
+  {
+   "Loyalty_Member": "Yes",
+   "n": 336,
+   "mean_spend": 159886.3155,
+   "churn_rate": 0.1339,
+   "satisfaction": 3.9381
+  }
+ ],
+ "churn_by_sat": [
+  {
+   "Satisfaction_Score": 1.0,
+   "count": 1,
+   "mean": 1.0
+  },
+  {
+   "Satisfaction_Score": 2.0,
+   "count": 24,
+   "mean": 0.625
+  },
+  {
+   "Satisfaction_Score": 3.0,
+   "count": 212,
+   "mean": 0.2877
+  },
+  {
+   "Satisfaction_Score": 4.0,
+   "count": 383,
+   "mean": 0.1854
+  },
+  {
+   "Satisfaction_Score": 5.0,
+   "count": 160,
+   "mean": 0.125
+  }
+ ],
+ "churn_by_complaints": [
+  {
+   "Complaints": 0.0,
+   "count": 527,
+   "mean": 0.1841
+  },
+  {
+   "Complaints": 1.0,
+   "count": 204,
+   "mean": 0.2696
+  },
+  {
+   "Complaints": 2.0,
+   "count": 47,
+   "mean": 0.2766
+  },
+  {
+   "Complaints": 3.0,
+   "count": 6,
+   "mean": 0.3333
+  }
+ ],
+ "overall_churn": 0.21375,
+ "credit": {
+  "n": 1056,
+  "default_rate": 0.0946969696969697,
+  "mean_dpd": 7.802083333333333,
+  "pct_overdue": 98.01136363636364,
+  "defaulted_revenue": 19369079
+ },
+ "sales_branch": [
+  {
+   "Branch": "Kampala",
+   "txn": 2039,
+   "revenue": 356070168,
+   "gp": 73086086,
+   "basket": 174629.8028,
+   "disc": 0.1069,
+   "margin_pct": 20.5258
+  },
+  {
+   "Branch": "Wakiso",
+   "txn": 1585,
+   "revenue": 285669837,
+   "gp": 57682191,
+   "basket": 180233.3356,
+   "disc": 0.1084,
+   "margin_pct": 20.1919
+  },
+  {
+   "Branch": "Mukono",
+   "txn": 1260,
+   "revenue": 221099984,
+   "gp": 46712637,
+   "basket": 175476.1778,
+   "disc": 0.1062,
+   "margin_pct": 21.1274
+  },
+  {
+   "Branch": "Jinja",
+   "txn": 1116,
+   "revenue": 195356909,
+   "gp": 41505763,
+   "basket": 175050.9937,
+   "disc": 0.1063,
+   "margin_pct": 21.2461
+  }
+ ],
+ "sales_category": [
+  {
+   "Product_Category": "Electronics",
+   "txn": 965,
+   "revenue": 517708033,
+   "gp": 77586013,
+   "disc": 0.1049,
+   "neg_gp": 73,
+   "margin_pct": 14.9864,
+   "rev_share_pct": 48.9236
+  },
+  {
+   "Product_Category": "Household",
+   "txn": 1139,
+   "revenue": 157331508,
+   "gp": 37277741,
+   "disc": 0.1082,
+   "neg_gp": 0,
+   "margin_pct": 23.6938,
+   "rev_share_pct": 14.8679
+  },
+  {
+   "Product_Category": "Apparel",
+   "txn": 744,
+   "revenue": 143168605,
+   "gp": 55000165,
+   "disc": 0.1086,
+   "neg_gp": 0,
+   "margin_pct": 38.4164,
+   "rev_share_pct": 13.5295
+  },
+  {
+   "Product_Category": "Groceries",
+   "txn": 2028,
+   "revenue": 130807594,
+   "gp": 16794430,
+   "disc": 0.1064,
+   "neg_gp": 224,
+   "margin_pct": 12.839,
+   "rev_share_pct": 12.3614
+  },
+  {
+   "Product_Category": "Personal Care",
+   "txn": 1076,
+   "revenue": 100714189,
+   "gp": 30761387,
+   "disc": 0.107,
+   "neg_gp": 0,
+   "margin_pct": 30.5433,
+   "rev_share_pct": 9.5175
+  },
+  {
+   "Product_Category": "Unknown",
+   "txn": 48,
+   "revenue": 8466969,
+   "gp": 1566941,
+   "disc": 0.1197,
+   "neg_gp": 5,
+   "margin_pct": 18.5065,
+   "rev_share_pct": 0.8001
+  }
+ ],
+ "sales_payment": [
+  {
+   "Payment_Method": "Card",
+   "txn": 1360,
+   "revenue": 234031312,
+   "default_rate": 0.0,
+   "fraud_rate": 0.0154,
+   "dpd": 0.0,
+   "txn_share_pct": 22.6667
+  },
+  {
+   "Payment_Method": "Cash",
+   "txn": 1344,
+   "revenue": 228214162,
+   "default_rate": 0.0,
+   "fraud_rate": 0.0149,
+   "dpd": 0.0,
+   "txn_share_pct": 22.4
+  },
+  {
+   "Payment_Method": "Credit",
+   "txn": 1056,
+   "revenue": 189192482,
+   "default_rate": 0.0947,
+   "fraud_rate": 0.0104,
+   "dpd": 7.8021,
+   "txn_share_pct": 17.6
+  },
+  {
+   "Payment_Method": "Mobile Money",
+   "txn": 2240,
+   "revenue": 406758942,
+   "default_rate": 0.0,
+   "fraud_rate": 0.0112,
+   "dpd": 0.0,
+   "txn_share_pct": 37.3333
+  }
+ ],
+ "sales_fraud_branch": [
+  {
+   "Branch": "Kampala",
+   "sum": 24,
+   "mean": 0.0118
+  },
+  {
+   "Branch": "Wakiso",
+   "sum": 19,
+   "mean": 0.012
+  },
+  {
+   "Branch": "Mukono",
+   "sum": 19,
+   "mean": 0.0151
+  },
+  {
+   "Branch": "Jinja",
+   "sum": 15,
+   "mean": 0.0134
+  }
+ ],
+ "sales_txn_year": [
+  {
+   "Year": 2024,
+   "txn": 3080,
+   "revenue": 550967032
+  },
+  {
+   "Year": 2025,
+   "txn": 2920,
+   "revenue": 507229866
+  }
+ ],
+ "dpd_buckets": {
+  "0": 21,
+  "1-7": 583,
+  "8-14": 315,
+  "15-30": 130,
+  ">30": 7
+ },
+ "correlations": [
+  {
+   "pair": "Visits_Per_Month vs Average_Monthly_Spending_UGX",
+   "n": 800,
+   "pearson_r": 0.54821,
+   "ci_low": 0.49782,
+   "ci_high": 0.59492,
+   "pearson_p": 0.0,
+   "r_squared": 0.30054,
+   "spearman_rho": 0.54308,
+   "spearman_p": 0.0,
+   "kendall_tau": 0.40709,
+   "kendall_p": 0.0
+  },
+  {
+   "pair": "Visits_Per_Month vs Satisfaction_Score",
+   "n": 780,
+   "pearson_r": 0.22604,
+   "ci_low": 0.15836,
+   "ci_high": 0.29162,
+   "pearson_p": 0.0,
+   "r_squared": 0.0511,
+   "spearman_rho": 0.23946,
+   "spearman_p": 0.0,
+   "kendall_tau": 0.19982,
+   "kendall_p": 0.0
+  },
+  {
+   "pair": "Satisfaction_Score vs Average_Monthly_Spending_UGX",
+   "n": 780,
+   "pearson_r": 0.38128,
+   "ci_low": 0.31964,
+   "ci_high": 0.43971,
+   "pearson_p": 0.0,
+   "r_squared": 0.14537,
+   "spearman_rho": 0.36837,
+   "spearman_p": 0.0,
+   "kendall_tau": 0.2867,
+   "kendall_p": 0.0
+  }
+ ],
+ "spend_by_visits": [
+  {
+   "Visits_Per_Month": 1,
+   "count": 137,
+   "mean": 106492.9
+  },
+  {
+   "Visits_Per_Month": 2,
+   "count": 163,
+   "mean": 119945.5
+  },
+  {
+   "Visits_Per_Month": 3,
+   "count": 168,
+   "mean": 139189.4
+  },
+  {
+   "Visits_Per_Month": 4,
+   "count": 136,
+   "mean": 156687.9
+  },
+  {
+   "Visits_Per_Month": 5,
+   "count": 118,
+   "mean": 173406.6
+  },
+  {
+   "Visits_Per_Month": 6,
+   "count": 44,
+   "mean": 191223.6
+  },
+  {
+   "Visits_Per_Month": 7,
+   "count": 20,
+   "mean": 192101.6
+  },
+  {
+   "Visits_Per_Month": 8,
+   "count": 8,
+   "mean": 206744.6
+  },
+  {
+   "Visits_Per_Month": 9,
+   "count": 4,
+   "mean": 249097.2
+  },
+  {
+   "Visits_Per_Month": 10,
+   "count": 2,
+   "mean": 225515.5
+  }
+ ],
+ "spend_by_sat": [
+  {
+   "Satisfaction_Score": 1.0,
+   "count": 1,
+   "mean": 121261.0
+  },
+  {
+   "Satisfaction_Score": 2.0,
+   "count": 24,
+   "mean": 105112.1
+  },
+  {
+   "Satisfaction_Score": 3.0,
+   "count": 212,
+   "mean": 118805.1
+  },
+  {
+   "Satisfaction_Score": 4.0,
+   "count": 383,
+   "mean": 146799.7
+  },
+  {
+   "Satisfaction_Score": 5.0,
+   "count": 160,
+   "mean": 172893.6
+  }
+ ],
+ "seasonality_index": {
+  "1": 96.9,
+  "2": 104.3,
+  "3": 106.0,
+  "4": 107.6,
+  "5": 107.8,
+  "6": 101.5,
+  "7": 96.9,
+  "8": 93.5,
+  "9": 91.8,
+  "10": 90.1,
+  "11": 98.5,
+  "12": 105.2
+ },
+ "opex_ratio_tests": {
+  "kruskal_H": 1.6358462199312953,
+  "kruskal_p": 0.6512895172229394,
+  "anova_F": 0.7023616926277508,
+  "anova_p": 0.5530124928726865
+ },
+ "branch_summary": [
+  {
+   "Branch": "Kampala",
+   "rev_total_bn": 5.4151,
+   "rev_mean_m": 225.6288,
+   "rev_sd_m": 14.9764,
+   "rev_cv_pct": 6.6376,
+   "rev_min_m": 195.834,
+   "rev_max_m": 256.2462,
+   "opex_total_bn": 1.1027,
+   "opex_mean_m": 45.9474,
+   "opex_sd_m": 4.6197,
+   "opex_cv_pct": 10.0544,
+   "opex_ratio_pct": 20.3641,
+   "op_margin_pct": 10.2664,
+   "rev_growth_pct": 4.1308,
+   "opex_growth_pct": 2.8307,
+   "rev_share_pct": 32.2161,
+   "rev_trend_m_per_month": 0.1423,
+   "rev_trend_p": 0.7551,
+   "opex_ratio_trend_pp_per_month": -0.0071,
+   "opex_ratio_trend_p": 0.8744,
+   "corr_rev_opex": 0.7058
+  },
+  {
+   "Branch": "Wakiso",
+   "rev_total_bn": 4.5315,
+   "rev_mean_m": 188.8143,
+   "rev_sd_m": 12.0837,
+   "rev_cv_pct": 6.3998,
+   "rev_min_m": 168.6539,
+   "rev_max_m": 211.6161,
+   "opex_total_bn": 0.9253,
+   "opex_mean_m": 38.553,
+   "opex_sd_m": 4.2428,
+   "opex_cv_pct": 11.0051,
+   "opex_ratio_pct": 20.4184,
+   "op_margin_pct": 10.4275,
+   "rev_growth_pct": 2.4099,
+   "opex_growth_pct": 4.6344,
+   "rev_share_pct": 26.9596,
+   "rev_trend_m_per_month": -0.032,
+   "rev_trend_p": 0.9308,
+   "opex_ratio_trend_pp_per_month": -0.0028,
+   "opex_ratio_trend_p": 0.9487,
+   "corr_rev_opex": 0.809
+  },
+  {
+   "Branch": "Mukono",
+   "rev_total_bn": 3.6493,
+   "rev_mean_m": 152.0532,
+   "rev_sd_m": 13.8483,
+   "rev_cv_pct": 9.1076,
+   "rev_min_m": 124.4642,
+   "rev_max_m": 173.8517,
+   "opex_total_bn": 0.7514,
+   "opex_mean_m": 31.3066,
+   "opex_sd_m": 3.0182,
+   "opex_cv_pct": 9.6407,
+   "opex_ratio_pct": 20.5892,
+   "op_margin_pct": 10.101,
+   "rev_growth_pct": 6.4801,
+   "opex_growth_pct": 4.3905,
+   "rev_share_pct": 21.7107,
+   "rev_trend_m_per_month": 0.2557,
+   "rev_trend_p": 0.5431,
+   "opex_ratio_trend_pp_per_month": -0.0086,
+   "opex_ratio_trend_p": 0.8122,
+   "corr_rev_opex": 0.8118
+  },
+  {
+   "Branch": "Jinja",
+   "rev_total_bn": 3.2127,
+   "rev_mean_m": 133.863,
+   "rev_sd_m": 9.5542,
+   "rev_cv_pct": 7.1373,
+   "rev_min_m": 115.229,
+   "rev_max_m": 152.3394,
+   "opex_total_bn": 0.67,
+   "opex_mean_m": 27.9187,
+   "opex_sd_m": 2.8217,
+   "opex_cv_pct": 10.1068,
+   "opex_ratio_pct": 20.8562,
+   "op_margin_pct": 9.7755,
+   "rev_growth_pct": 3.9121,
+   "opex_growth_pct": 6.57,
+   "rev_share_pct": 19.1135,
+   "rev_trend_m_per_month": 0.1953,
+   "rev_trend_p": 0.5003,
+   "opex_ratio_trend_pp_per_month": 0.0134,
+   "opex_ratio_trend_p": 0.72,
+   "corr_rev_opex": 0.8003
+  }
+ ],
+ "company_rev_growth_pct": 4.125296426800307,
+ "company_opex_growth_pct": 4.372256886327164,
+ "model_n": 764,
+ "model_n_dropped": 36,
+ "ols": {
+  "coef": [
+   {
+    "index": "Intercept",
+    "coef": 13342.225025,
+    "se": 8346.746609,
+    "t": 1.598494,
+    "p": 0.110351,
+    "ci_low": -3043.365251,
+    "ci_high": 29727.815301,
+    "se_HC3": 8603.911181,
+    "p_HC3": 0.12097,
+    "std_beta": NaN
+   },
+   {
+    "index": "C(Loyalty_Member)[T.Yes]",
+    "coef": 25509.933068,
+    "se": 2689.703113,
+    "t": 9.484293,
+    "p": 0.0,
+    "ci_low": 20229.747238,
+    "ci_high": 30790.118899,
+    "se_HC3": 2707.159713,
+    "p_HC3": 0.0,
+    "std_beta": NaN
+   },
+   {
+    "index": "C(Customer_Type)[T.Regular]",
+    "coef": 4541.824542,
+    "se": 2929.000035,
+    "t": 1.55064,
+    "p": 0.121407,
+    "ci_low": -1208.127713,
+    "ci_high": 10291.776796,
+    "se_HC3": 2933.080848,
+    "p_HC3": 0.121506,
+    "std_beta": NaN
+   },
+   {
+    "index": "C(Customer_Type)[T.Premium]",
+    "coef": 37246.285614,
+    "se": 3927.508189,
+    "t": 9.483439,
+    "p": 0.0,
+    "ci_low": 29536.150995,
+    "ci_high": 44956.420233,
+    "se_HC3": 4113.591484,
+    "p_HC3": 0.0,
+    "std_beta": NaN
+   },
+   {
+    "index": "Age",
+    "coef": 219.481441,
+    "se": 119.229411,
+    "t": 1.840833,
+    "p": 0.066038,
+    "ci_low": -14.57913,
+    "ci_high": 453.542011,
+    "se_HC3": 118.067299,
+    "p_HC3": 0.063034,
+    "std_beta": 0.047106
+   },
+   {
+    "index": "Customer_Tenure_Months",
+    "coef": 311.448917,
+    "se": 72.457439,
+    "t": 4.29837,
+    "p": 1.9e-05,
+    "ci_low": 169.20692,
+    "ci_high": 453.690914,
+    "se_HC3": 75.732975,
+    "p_HC3": 3.9e-05,
+    "std_beta": 0.116182
+   },
+   {
+    "index": "Visits_Per_Month",
+    "coef": 13728.965164,
+    "se": 781.286074,
+    "t": 17.572264,
+    "p": 0.0,
+    "ci_low": 12195.21386,
+    "ci_high": 15262.716469,
+    "se_HC3": 783.205484,
+    "p_HC3": 0.0,
+    "std_beta": 0.461813
+   },
+   {
+    "index": "Satisfaction_Score",
+    "coef": 13129.866283,
+    "se": 1853.215131,
+    "t": 7.084912,
+    "p": 0.0,
+    "ci_low": 9491.799231,
+    "ci_high": 16767.933336,
+    "se_HC3": 1863.745274,
+    "p_HC3": 0.0,
+    "std_beta": 0.196762
+   },
+   {
+    "index": "Complaints",
+    "coef": -6649.568961,
+    "se": 2089.521433,
+    "t": -3.182341,
+    "p": 0.001521,
+    "ci_low": -10751.531519,
+    "ci_high": -2547.606402,
+    "se_HC3": 2042.380555,
+    "p_HC3": 0.001131,
+    "std_beta": -0.081701
+   }
+  ],
+  "r2": 0.5081461622449885,
+  "adj_r2": 0.5029344659508957,
+  "F": 97.50110781031954,
+  "F_p": 5.6091542588491706e-111,
+  "rmse": 36305.62521088207,
+  "aic": 18220.668990577775,
+  "n": 764,
+  "df_model": 8.0,
+  "df_resid": 755.0
+ },
+ "ols_diag": {
+  "vif_max": 1.2547477783139929,
+  "vif": {
+   "C(Loyalty_Member)[T.Yes]": 1.016,
+   "C(Customer_Type)[T.Regular]": 1.241,
+   "C(Customer_Type)[T.Premium]": 1.255,
+   "Age": 1.005,
+   "Customer_Tenure_Months": 1.121,
+   "Visits_Per_Month": 1.06,
+   "Satisfaction_Score": 1.184,
+   "Complaints": 1.012
+  },
+  "bp_LM": 6.391868943192117,
+  "bp_p": 0.6034248902724351,
+  "jb": 1.1578146271556913,
+  "jb_p": 0.5605104942792505,
+  "shapiro_W": 0.9986225200940824,
+  "shapiro_p": 0.827460322571747,
+  "resid_skew": 0.06609191413008163,
+  "resid_kurt": -0.13747209050044207,
+  "reset_F": 0.04306149530056339,
+  "reset_p": 0.8356655553406374,
+  "cooks_max": 0.022461435547856963,
+  "cooks_gt_4n": 40,
+  "durbin_watson": 1.9391688413724135,
+  "cv_rmse": 36640.71268273387,
+  "cv_r2": 0.493053118358319,
+  "log_model_r2": 0.4511921885077719,
+  "condition_number": 327.4012311466496,
+  "imp_model_coef": {
+   "Intercept": 13119.47,
+   "C(Loyalty_Member)[T.Yes]": 25806.96,
+   "C(Customer_Type)[T.Regular]": 4651.97,
+   "C(Customer_Type)[T.Premium]": 36501.73,
+   "Age": 212.87,
+   "Customer_Tenure_Months": 348.85,
+   "Visits_Per_Month": 13804.52,
+   "Satisfaction_Score": 12902.37,
+   "Complaints": -6783.74,
+   "Satisfaction_Missing": -5104.07,
+   "Complaints_Missing": 490.19
+  },
+  "imp_model_p": {
+   "Intercept": 0.1123,
+   "C(Loyalty_Member)[T.Yes]": 0.0,
+   "C(Customer_Type)[T.Regular]": 0.1065,
+   "C(Customer_Type)[T.Premium]": 0.0,
+   "Age": 0.0701,
+   "Customer_Tenure_Months": 0.0,
+   "Visits_Per_Month": 0.0,
+   "Satisfaction_Score": 0.0,
+   "Complaints": 0.001,
+   "Satisfaction_Missing": 0.5381,
+   "Complaints_Missing": 0.9578
+  },
+  "imp_r2": 0.5086321152843953
+ },
+ "logit": {
+  "coef": [
+   {
+    "index": "Intercept",
+    "coef": 2.404472,
+    "se": 0.59805,
+    "z": 4.020523,
+    "p": 5.8e-05,
+    "OR": 11.072587,
+    "OR_low": 3.429164,
+    "OR_high": 35.752787,
+    "AME_pp": NaN,
+    "AME_p": NaN
+   },
+   {
+    "index": "C(Loyalty_Member)[T.Yes]",
+    "coef": -0.894773,
+    "se": 0.207702,
+    "z": -4.307976,
+    "p": 1.6e-05,
+    "OR": 0.4087,
+    "OR_low": 0.272025,
+    "OR_high": 0.614046,
+    "AME_pp": -13.099941,
+    "AME_p": 8e-06
+   },
+   {
+    "index": "C(Customer_Type)[T.Regular]",
+    "coef": -0.429994,
+    "se": 0.208632,
+    "z": -2.061015,
+    "p": 0.039302,
+    "OR": 0.650513,
+    "OR_low": 0.432183,
+    "OR_high": 0.979138,
+    "AME_pp": -6.295335,
+    "AME_p": 0.037667
+   },
+   {
+    "index": "C(Customer_Type)[T.Premium]",
+    "coef": -0.19857,
+    "se": 0.28399,
+    "z": -0.699215,
+    "p": 0.484418,
+    "OR": 0.819902,
+    "OR_low": 0.469926,
+    "OR_high": 1.430523,
+    "AME_pp": -2.907169,
+    "AME_p": 0.483916
+   },
+   {
+    "index": "Age",
+    "coef": -0.006932,
+    "se": 0.008503,
+    "z": -0.81525,
+    "p": 0.414929,
+    "OR": 0.993092,
+    "OR_low": 0.976677,
+    "OR_high": 1.009782,
+    "AME_pp": -0.101495,
+    "AME_p": 0.414204
+   },
+   {
+    "index": "Customer_Tenure_Months",
+    "coef": -0.018494,
+    "se": 0.006259,
+    "z": -2.954906,
+    "p": 0.003128,
+    "OR": 0.981676,
+    "OR_low": 0.969708,
+    "OR_high": 0.993792,
+    "AME_pp": -0.270756,
+    "AME_p": 0.002724
+   },
+   {
+    "index": "Visits_Per_Month",
+    "coef": -0.309998,
+    "se": 0.064776,
+    "z": -4.78572,
+    "p": 2e-06,
+    "OR": 0.733449,
+    "OR_low": 0.646,
+    "OR_high": 0.832735,
+    "AME_pp": -4.538523,
+    "AME_p": 1e-06
+   },
+   {
+    "index": "Satisfaction_Score",
+    "coef": -0.445307,
+    "se": 0.1317,
+    "z": -3.381209,
+    "p": 0.000722,
+    "OR": 0.640628,
+    "OR_low": 0.494883,
+    "OR_high": 0.829296,
+    "AME_pp": -6.51952,
+    "AME_p": 0.000536
+   },
+   {
+    "index": "Complaints",
+    "coef": 0.468886,
+    "se": 0.143935,
+    "z": 3.257625,
+    "p": 0.001123,
+    "OR": 1.598213,
+    "OR_low": 1.20536,
+    "OR_high": 2.119104,
+    "AME_pp": 6.864731,
+    "AME_p": 0.000873
+   }
+  ],
+  "n": 764,
+  "events": 164,
+  "pseudo_r2": 0.126192369071368,
+  "llr": 100.28000368403684,
+  "llr_p": 3.742046878129718e-18,
+  "aic": 712.3798035767617,
+  "auc": 0.7446646341463413,
+  "cv_auc": 0.7237906504065041,
+  "brier": 0.14672875103187663,
+  "hl_stat": 3.5074834784925155,
+  "hl_p": 0.898608082000729,
+  "cm_050": {
+   "threshold": 0.5,
+   "tn": 583,
+   "fp": 17,
+   "fn": 140,
+   "tp": 24,
+   "accuracy": 0.7945026178010471,
+   "sensitivity": 0.14634146341463414,
+   "specificity": 0.9716666666666667,
+   "precision": 0.5853658536585366
+  },
+  "cm_opt": {
+   "threshold": 0.20372969512297834,
+   "tn": 379,
+   "fp": 221,
+   "fn": 41,
+   "tp": 123,
+   "accuracy": 0.6570680628272252,
+   "sensitivity": 0.75,
+   "specificity": 0.6316666666666667,
+   "precision": 0.35755813953488375
+  },
+  "vif_max": 1.2547477783139929,
+  "imp_OR": {
+   "Intercept": 11.3673,
+   "C(Loyalty_Member)[T.Yes]": 0.3952,
+   "C(Customer_Type)[T.Regular]": 0.6072,
+   "C(Customer_Type)[T.Premium]": 0.792,
+   "Age": 0.9941,
+   "Customer_Tenure_Months": 0.9795,
+   "Visits_Per_Month": 0.7304,
+   "Satisfaction_Score": 0.6484,
+   "Complaints": 1.6173,
+   "Satisfaction_Missing": 0.7334,
+   "Complaints_Missing": 1.9424
+  },
+  "imp_p": {
+   "Intercept": 0.0,
+   "C(Loyalty_Member)[T.Yes]": 0.0,
+   "C(Customer_Type)[T.Regular]": 0.0153,
+   "C(Customer_Type)[T.Premium]": 0.3984,
+   "Age": 0.4843,
+   "Customer_Tenure_Months": 0.0008,
+   "Visits_Per_Month": 0.0,
+   "Satisfaction_Score": 0.0009,
+   "Complaints": 0.0007,
+   "Satisfaction_Missing": 0.6507,
+   "Complaints_Missing": 0.2911
+  }
+ },
+ "predictions": [
+  {
+   "Customer": "A",
+   "Age": 25,
+   "Customer_Tenure_Months": 6,
+   "Visits_Per_Month": 2,
+   "Satisfaction_Score": 2,
+   "Complaints": 2,
+   "Loyalty_Member": "No",
+   "Customer_Type": "Occasional",
+   "linear_predictor": 1.547363,
+   "p_churn": 0.824533,
+   "ci_low": 0.683401,
+   "ci_high": 0.910949,
+   "rank": 1,
+   "flag_at_opt_threshold": true
+  },
+  {
+   "Customer": "B",
+   "Age": 40,
+   "Customer_Tenure_Months": 36,
+   "Visits_Per_Month": 5,
+   "Satisfaction_Score": 4,
+   "Complaints": 0,
+   "Loyalty_Member": "Yes",
+   "Customer_Type": "Premium",
+   "linear_predictor": -2.963153,
+   "p_churn": 0.049119,
+   "ci_low": 0.026371,
+   "ci_high": 0.08968,
+   "rank": 3,
+   "flag_at_opt_threshold": false
+  },
+  {
+   "Customer": "C",
+   "Age": 55,
+   "Customer_Tenure_Months": 12,
+   "Visits_Per_Month": 2,
+   "Satisfaction_Score": 2,
+   "Complaints": 3,
+   "Loyalty_Member": "No",
+   "Customer_Type": "Regular",
+   "linear_predictor": 1.26732,
+   "p_churn": 0.780284,
+   "ci_low": 0.581985,
+   "ci_high": 0.900582,
+   "rank": 2,
+   "flag_at_opt_threshold": true
+  }
+ ],
+ "pred_contrib": {
+  "A": {
+   "Intercept": 2.4045,
+   "C(Loyalty_Member)[T.Yes]": -0.0,
+   "C(Customer_Type)[T.Regular]": -0.0,
+   "C(Customer_Type)[T.Premium]": -0.0,
+   "Age": -0.1733,
+   "Customer_Tenure_Months": -0.111,
+   "Visits_Per_Month": -0.62,
+   "Satisfaction_Score": -0.8906,
+   "Complaints": 0.9378
+  },
+  "B": {
+   "Intercept": 2.4045,
+   "C(Loyalty_Member)[T.Yes]": -0.8948,
+   "C(Customer_Type)[T.Regular]": -0.0,
+   "C(Customer_Type)[T.Premium]": -0.1986,
+   "Age": -0.2773,
+   "Customer_Tenure_Months": -0.6658,
+   "Visits_Per_Month": -1.55,
+   "Satisfaction_Score": -1.7812,
+   "Complaints": 0.0
+  },
+  "C": {
+   "Intercept": 2.4045,
+   "C(Loyalty_Member)[T.Yes]": -0.0,
+   "C(Customer_Type)[T.Regular]": -0.43,
+   "C(Customer_Type)[T.Premium]": -0.0,
+   "Age": -0.3813,
+   "Customer_Tenure_Months": -0.2219,
+   "Visits_Per_Month": -0.62,
+   "Satisfaction_Score": -0.8906,
+   "Complaints": 1.4067
+  }
+ },
+ "pred_also_ols_spend": {
+  "A": 61116.0,
+  "B": 217254.0,
+  "C": 67462.0
+ },
+ "ratios": [
+  {
+   "Branch": "Kampala",
+   "Year": 2024,
+   "Current_Ratio": 1.2681,
+   "Quick_Ratio": 0.7816,
+   "Gross_Profit_Margin_pct": 30.7509,
+   "Net_Profit_Margin_pct": 7.0922,
+   "Inventory_Turnover_x": 21.8566,
+   "Days_Inventory": 16.6997,
+   "Debt_to_Equity_x": 0.9978,
+   "IntBearingDebt_to_Equity_x": 0.6741,
+   "Opex_to_Revenue_pct": 20.4947,
+   "Interest_Cover_x": 12.8203,
+   "ROA_pct": 21.7542,
+   "ROE_pct": 43.4603,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "Branch": "Kampala",
+   "Year": 2025,
+   "Current_Ratio": 1.2032,
+   "Quick_Ratio": 0.7428,
+   "Gross_Profit_Margin_pct": 30.5149,
+   "Net_Profit_Margin_pct": 7.1071,
+   "Inventory_Turnover_x": 21.9136,
+   "Days_Inventory": 16.6563,
+   "Debt_to_Equity_x": 1.0309,
+   "IntBearingDebt_to_Equity_x": 0.6918,
+   "Opex_to_Revenue_pct": 20.2388,
+   "Interest_Cover_x": 12.8452,
+   "ROA_pct": 22.0096,
+   "ROE_pct": 44.699,
+   "Revenue_Growth_pct": 4.1308,
+   "NetProfit_Growth_pct": 4.3503
+  },
+  {
+   "Branch": "Wakiso",
+   "Year": 2024,
+   "Current_Ratio": 1.4319,
+   "Quick_Ratio": 0.92,
+   "Gross_Profit_Margin_pct": 30.1052,
+   "Net_Profit_Margin_pct": 6.8316,
+   "Inventory_Turnover_x": 21.5416,
+   "Days_Inventory": 16.944,
+   "Debt_to_Equity_x": 0.928,
+   "IntBearingDebt_to_Equity_x": 0.6339,
+   "Opex_to_Revenue_pct": 20.1965,
+   "Interest_Cover_x": 12.386,
+   "ROA_pct": 20.4213,
+   "ROE_pct": 39.3716,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "Branch": "Wakiso",
+   "Year": 2025,
+   "Current_Ratio": 1.2886,
+   "Quick_Ratio": 0.838,
+   "Gross_Profit_Margin_pct": 31.5692,
+   "Net_Profit_Margin_pct": 7.6005,
+   "Inventory_Turnover_x": 21.622,
+   "Days_Inventory": 16.8809,
+   "Debt_to_Equity_x": 0.9868,
+   "IntBearingDebt_to_Equity_x": 0.6691,
+   "Opex_to_Revenue_pct": 20.6352,
+   "Interest_Cover_x": 13.6675,
+   "ROA_pct": 23.269,
+   "ROE_pct": 46.2306,
+   "Revenue_Growth_pct": 2.4099,
+   "NetProfit_Growth_pct": 13.937
+  },
+  {
+   "Branch": "Mukono",
+   "Year": 2024,
+   "Current_Ratio": 1.3125,
+   "Quick_Ratio": 0.8459,
+   "Gross_Profit_Margin_pct": 30.7322,
+   "Net_Profit_Margin_pct": 6.8494,
+   "Inventory_Turnover_x": 22.2737,
+   "Days_Inventory": 16.387,
+   "Debt_to_Equity_x": 0.9863,
+   "IntBearingDebt_to_Equity_x": 0.6599,
+   "Opex_to_Revenue_pct": 20.7997,
+   "Interest_Cover_x": 12.4156,
+   "ROA_pct": 20.6857,
+   "ROE_pct": 41.0889,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "Branch": "Mukono",
+   "Year": 2025,
+   "Current_Ratio": 1.2487,
+   "Quick_Ratio": 0.7941,
+   "Gross_Profit_Margin_pct": 30.6508,
+   "Net_Profit_Margin_pct": 7.0944,
+   "Inventory_Turnover_x": 22.7468,
+   "Days_Inventory": 16.0462,
+   "Debt_to_Equity_x": 1.0031,
+   "IntBearingDebt_to_Equity_x": 0.6802,
+   "Opex_to_Revenue_pct": 20.3916,
+   "Interest_Cover_x": 12.8241,
+   "ROA_pct": 21.9019,
+   "ROE_pct": 43.8705,
+   "Revenue_Growth_pct": 6.4801,
+   "NetProfit_Growth_pct": 10.2901
+  },
+  {
+   "Branch": "Jinja",
+   "Year": 2024,
+   "Current_Ratio": 1.264,
+   "Quick_Ratio": 0.79,
+   "Gross_Profit_Margin_pct": 30.6654,
+   "Net_Profit_Margin_pct": 6.9582,
+   "Inventory_Turnover_x": 22.8643,
+   "Days_Inventory": 15.9638,
+   "Debt_to_Equity_x": 0.9942,
+   "IntBearingDebt_to_Equity_x": 0.6765,
+   "Opex_to_Revenue_pct": 20.5878,
+   "Interest_Cover_x": 12.597,
+   "ROA_pct": 21.46,
+   "ROE_pct": 42.7952,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "Branch": "Jinja",
+   "Year": 2025,
+   "Current_Ratio": 1.2737,
+   "Quick_Ratio": 0.8054,
+   "Gross_Profit_Margin_pct": 30.5992,
+   "Net_Profit_Margin_pct": 6.5136,
+   "Inventory_Turnover_x": 22.8718,
+   "Days_Inventory": 15.9585,
+   "Debt_to_Equity_x": 0.9815,
+   "IntBearingDebt_to_Equity_x": 0.6761,
+   "Opex_to_Revenue_pct": 21.1144,
+   "Interest_Cover_x": 11.856,
+   "ROA_pct": 20.2041,
+   "ROE_pct": 40.0338,
+   "Revenue_Growth_pct": 3.9121,
+   "NetProfit_Growth_pct": -2.7271
+  }
+ ],
+ "ratio_change": [
+  {
+   "index": "Kampala",
+   "Current_Ratio": -0.065,
+   "Quick_Ratio": -0.0388,
+   "Gross_Profit_Margin_pct": -0.2359,
+   "Net_Profit_Margin_pct": 0.015,
+   "Inventory_Turnover_x": 0.057,
+   "Days_Inventory": -0.0434,
+   "Debt_to_Equity_x": 0.0331,
+   "IntBearingDebt_to_Equity_x": 0.0178,
+   "Opex_to_Revenue_pct": -0.2559,
+   "Interest_Cover_x": 0.0249,
+   "ROA_pct": 0.2554,
+   "ROE_pct": 1.2386,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "index": "Wakiso",
+   "Current_Ratio": -0.1433,
+   "Quick_Ratio": -0.0819,
+   "Gross_Profit_Margin_pct": 1.464,
+   "Net_Profit_Margin_pct": 0.769,
+   "Inventory_Turnover_x": 0.0805,
+   "Days_Inventory": -0.0631,
+   "Debt_to_Equity_x": 0.0588,
+   "IntBearingDebt_to_Equity_x": 0.0351,
+   "Opex_to_Revenue_pct": 0.4387,
+   "Interest_Cover_x": 1.2816,
+   "ROA_pct": 2.8477,
+   "ROE_pct": 6.8591,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "index": "Mukono",
+   "Current_Ratio": -0.0639,
+   "Quick_Ratio": -0.0518,
+   "Gross_Profit_Margin_pct": -0.0814,
+   "Net_Profit_Margin_pct": 0.2451,
+   "Inventory_Turnover_x": 0.4731,
+   "Days_Inventory": -0.3408,
+   "Debt_to_Equity_x": 0.0167,
+   "IntBearingDebt_to_Equity_x": 0.0203,
+   "Opex_to_Revenue_pct": -0.4082,
+   "Interest_Cover_x": 0.4085,
+   "ROA_pct": 1.2161,
+   "ROE_pct": 2.7816,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  },
+  {
+   "index": "Jinja",
+   "Current_Ratio": 0.0097,
+   "Quick_Ratio": 0.0154,
+   "Gross_Profit_Margin_pct": -0.0662,
+   "Net_Profit_Margin_pct": -0.4446,
+   "Inventory_Turnover_x": 0.0075,
+   "Days_Inventory": -0.0052,
+   "Debt_to_Equity_x": -0.0127,
+   "IntBearingDebt_to_Equity_x": -0.0005,
+   "Opex_to_Revenue_pct": 0.5266,
+   "Interest_Cover_x": -0.741,
+   "ROA_pct": -1.256,
+   "ROE_pct": -2.7614,
+   "Revenue_Growth_pct": NaN,
+   "NetProfit_Growth_pct": NaN
+  }
+ ],
+ "ratios_company": [
+  {
+   "Financial_Year": 2024,
+   "Current_Ratio": 1.3207,
+   "Gross_Profit_Margin_pct": 30.555,
+   "Net_Profit_Margin_pct": 6.9436,
+   "Inventory_Turnover_x": 22.0423,
+   "Debt_to_Equity_x": 0.9749
+  },
+  {
+   "Financial_Year": 2025,
+   "Current_Ratio": 1.2489,
+   "Gross_Profit_Margin_pct": 30.8428,
+   "Net_Profit_Margin_pct": 7.1229,
+   "Inventory_Turnover_x": 22.1915,
+   "Debt_to_Equity_x": 1.0033
+  }
+ ],
+ "variance_branch": [
+  {
+   "Branch": "Kampala",
+   "bud_rev": 5239953666,
+   "act_rev": 5415090096,
+   "rev_var": 175136430,
+   "bud_opex": 1126581302,
+   "act_opex": 1102737053,
+   "opex_var": 23844249,
+   "rev_fav_months": 23,
+   "opex_fav_months": 20,
+   "rev_var_pct_mean": 3.3652,
+   "rev_var_pct_min": -1.3332,
+   "rev_var_pct_max": 8.0036,
+   "opex_var_pct_mean": 2.0575,
+   "opex_var_pct_min": -2.9974,
+   "opex_var_pct_max": 5.9188,
+   "rev_var_pct": 3.3423,
+   "opex_var_pct": 2.1165
+  },
+  {
+   "Branch": "Wakiso",
+   "bud_rev": 4516588183,
+   "act_rev": 4531543817,
+   "rev_var": 14955634,
+   "bud_opex": 926771407,
+   "act_opex": 925270815,
+   "opex_var": 1500592,
+   "rev_fav_months": 14,
+   "opex_fav_months": 12,
+   "rev_var_pct_mean": 0.3869,
+   "rev_var_pct_min": -4.6468,
+   "rev_var_pct_max": 5.7039,
+   "opex_var_pct_mean": 0.0683,
+   "opex_var_pct_min": -6.0789,
+   "opex_var_pct_max": 5.0411,
+   "rev_var_pct": 0.3311,
+   "opex_var_pct": 0.1619
+  },
+  {
+   "Branch": "Mukono",
+   "bud_rev": 3713682384,
+   "act_rev": 3649276932,
+   "rev_var": -64405452,
+   "bud_opex": 722661670,
+   "act_opex": 751358175,
+   "opex_var": -28696505,
+   "rev_fav_months": 5,
+   "opex_fav_months": 1,
+   "rev_var_pct_mean": -1.6448,
+   "rev_var_pct_min": -7.8933,
+   "rev_var_pct_max": 1.6557,
+   "opex_var_pct_mean": -4.0701,
+   "opex_var_pct_min": -9.0532,
+   "opex_var_pct_max": 0.5385,
+   "rev_var_pct": -1.7343,
+   "opex_var_pct": -3.9709
+  },
+  {
+   "Branch": "Jinja",
+   "bud_rev": 3344743877,
+   "act_rev": 3212712751,
+   "rev_var": -132031126,
+   "bud_opex": 643085953,
+   "act_opex": 670048647,
+   "opex_var": -26962694,
+   "rev_fav_months": 1,
+   "opex_fav_months": 0,
+   "rev_var_pct_mean": -3.8466,
+   "rev_var_pct_min": -8.3619,
+   "rev_var_pct_max": 3.3234,
+   "opex_var_pct_mean": -4.293,
+   "opex_var_pct_min": -10.0936,
+   "opex_var_pct_max": -0.2667,
+   "rev_var_pct": -3.9474,
+   "opex_var_pct": -4.1927
+  }
+ ],
+ "variance_year": [
+  {
+   "Branch": "Jinja",
+   "Year": 2024,
+   "rev_var": -63131981,
+   "bud_rev": 1638669943,
+   "opex_var": -15277172,
+   "bud_opex": 309091700,
+   "rev_var_pct": -3.8526,
+   "opex_var_pct": -4.9426
+  },
+  {
+   "Branch": "Jinja",
+   "Year": 2025,
+   "rev_var": -68899145,
+   "bud_rev": 1706073934,
+   "opex_var": -11685522,
+   "bud_opex": 333994253,
+   "rev_var_pct": -4.0385,
+   "opex_var_pct": -3.4987
+  },
+  {
+   "Branch": "Kampala",
+   "Year": 2024,
+   "rev_var": 83617292,
+   "bud_rev": 2569138268,
+   "opex_var": 11129944,
+   "bud_opex": 554803547,
+   "rev_var_pct": 3.2547,
+   "opex_var_pct": 2.0061
+  },
+  {
+   "Branch": "Kampala",
+   "Year": 2025,
+   "rev_var": 91519138,
+   "bud_rev": 2670815398,
+   "opex_var": 12714305,
+   "bud_opex": 571777755,
+   "rev_var_pct": 3.4266,
+   "opex_var_pct": 2.2236
+  },
+  {
+   "Branch": "Mukono",
+   "Year": 2024,
+   "rev_var": -13290471,
+   "bud_rev": 1780665505,
+   "opex_var": -16639310,
+   "bud_opex": 350969860,
+   "rev_var_pct": -0.7464,
+   "opex_var_pct": -4.741
+  },
+  {
+   "Branch": "Mukono",
+   "Year": 2025,
+   "rev_var": -51114981,
+   "bud_rev": 1933016879,
+   "opex_var": -12057195,
+   "bud_opex": 371691810,
+   "rev_var_pct": -2.6443,
+   "opex_var_pct": -3.2439
+  },
+  {
+   "Branch": "Wakiso",
+   "Year": 2024,
+   "rev_var": -172605,
+   "bud_rev": 2238967827,
+   "opex_var": 4616155,
+   "bud_opex": 456774168,
+   "rev_var_pct": -0.0077,
+   "opex_var_pct": 1.0106
+  },
+  {
+   "Branch": "Wakiso",
+   "Year": 2025,
+   "rev_var": 15128239,
+   "bud_rev": 2277620356,
+   "opex_var": -3115563,
+   "bud_opex": 469997239,
+   "rev_var_pct": 0.6642,
+   "opex_var_pct": -0.6629
+  }
+ ],
+ "attention": [
+  {
+   "Branch": "Jinja",
+   "Month": "Jan 2024",
+   "Rev_Var_UGX": -3826452,
+   "Rev_Var_pct": -3.14,
+   "Opex_Var_UGX": -1762395,
+   "Opex_Var_pct": -7.0
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Mar 2024",
+   "Rev_Var_UGX": -5570295,
+   "Rev_Var_pct": -3.84,
+   "Opex_Var_UGX": -2376195,
+   "Opex_Var_pct": -9.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Apr 2024",
+   "Rev_Var_UGX": -4648518,
+   "Rev_Var_pct": -3.13,
+   "Opex_Var_UGX": -2641793,
+   "Opex_Var_pct": -10.09
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "May 2024",
+   "Rev_Var_UGX": -8592069,
+   "Rev_Var_pct": -5.92,
+   "Opex_Var_UGX": -917885,
+   "Opex_Var_pct": -3.51
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jun 2024",
+   "Rev_Var_UGX": -11423934,
+   "Rev_Var_pct": -7.81,
+   "Opex_Var_UGX": -707052,
+   "Opex_Var_pct": -2.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Sep 2024",
+   "Rev_Var_UGX": -4239355,
+   "Rev_Var_pct": -3.26,
+   "Opex_Var_UGX": -1393851,
+   "Opex_Var_pct": -5.9
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Nov 2024",
+   "Rev_Var_UGX": -9865366,
+   "Rev_Var_pct": -6.82,
+   "Opex_Var_UGX": -1917624,
+   "Opex_Var_pct": -7.61
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Dec 2024",
+   "Rev_Var_UGX": -7681971,
+   "Rev_Var_pct": -5.27,
+   "Opex_Var_UGX": -521863,
+   "Opex_Var_pct": -1.8
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Feb 2025",
+   "Rev_Var_UGX": -10497375,
+   "Rev_Var_pct": -6.81,
+   "Opex_Var_UGX": -74338,
+   "Opex_Var_pct": -0.27
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Mar 2025",
+   "Rev_Var_UGX": -2715920,
+   "Rev_Var_pct": -1.78,
+   "Opex_Var_UGX": -1930493,
+   "Opex_Var_pct": -6.25
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jun 2025",
+   "Rev_Var_UGX": -12297485,
+   "Rev_Var_pct": -8.36,
+   "Opex_Var_UGX": -1516035,
+   "Opex_Var_pct": -5.72
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Aug 2025",
+   "Rev_Var_UGX": -7653183,
+   "Rev_Var_pct": -5.59,
+   "Opex_Var_UGX": -379342,
+   "Opex_Var_pct": -1.47
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Sep 2025",
+   "Rev_Var_UGX": -467161,
+   "Rev_Var_pct": -0.39,
+   "Opex_Var_UGX": -1432968,
+   "Opex_Var_pct": -6.1
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Nov 2025",
+   "Rev_Var_UGX": -5746355,
+   "Rev_Var_pct": -4.16,
+   "Opex_Var_UGX": -1648553,
+   "Opex_Var_pct": -6.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Dec 2025",
+   "Rev_Var_UGX": -10880616,
+   "Rev_Var_pct": -7.11,
+   "Opex_Var_UGX": -1788973,
+   "Opex_Var_pct": -6.94
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jan 2024",
+   "Rev_Var_UGX": 670069,
+   "Rev_Var_pct": 0.49,
+   "Opex_Var_UGX": -1570167,
+   "Opex_Var_pct": -5.9
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Mar 2024",
+   "Rev_Var_UGX": -537570,
+   "Rev_Var_pct": -0.34,
+   "Opex_Var_UGX": -1848171,
+   "Opex_Var_pct": -6.38
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jul 2024",
+   "Rev_Var_UGX": -2791545,
+   "Rev_Var_pct": -1.94,
+   "Opex_Var_UGX": -2500557,
+   "Opex_Var_pct": -9.05
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Oct 2024",
+   "Rev_Var_UGX": 924626,
+   "Rev_Var_pct": 0.75,
+   "Opex_Var_UGX": -1692677,
+   "Opex_Var_pct": -6.23
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Nov 2024",
+   "Rev_Var_UGX": -1310702,
+   "Rev_Var_pct": -0.87,
+   "Opex_Var_UGX": -1636197,
+   "Opex_Var_pct": -5.79
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Mar 2025",
+   "Rev_Var_UGX": -3628581,
+   "Rev_Var_pct": -2.12,
+   "Opex_Var_UGX": -2024882,
+   "Opex_Var_pct": -5.71
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Apr 2025",
+   "Rev_Var_UGX": -1022623,
+   "Rev_Var_pct": -0.62,
+   "Opex_Var_UGX": -1599371,
+   "Opex_Var_pct": -5.23
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Sep 2025",
+   "Rev_Var_UGX": -12298917,
+   "Rev_Var_pct": -7.89,
+   "Opex_Var_UGX": -1260621,
+   "Opex_Var_pct": -4.64
+  },
+  {
+   "Branch": "Wakiso",
+   "Month": "Nov 2024",
+   "Rev_Var_UGX": 776844,
+   "Rev_Var_pct": 0.42,
+   "Opex_Var_UGX": -2094223,
+   "Opex_Var_pct": -6.08
+  }
+ ],
+ "both_adverse": [
+  {
+   "Branch": "Kampala",
+   "Month": "Sep 2025",
+   "Rev_Var_pct": -1.33,
+   "Opex_Var_pct": -0.76
+  },
+  {
+   "Branch": "Wakiso",
+   "Month": "Mar 2024",
+   "Rev_Var_pct": -4.65,
+   "Opex_Var_pct": -2.38
+  },
+  {
+   "Branch": "Wakiso",
+   "Month": "Jul 2025",
+   "Rev_Var_pct": -1.26,
+   "Opex_Var_pct": -3.82
+  },
+  {
+   "Branch": "Wakiso",
+   "Month": "Nov 2025",
+   "Rev_Var_pct": -1.88,
+   "Opex_Var_pct": -1.53
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Mar 2024",
+   "Rev_Var_pct": -0.34,
+   "Opex_Var_pct": -6.38
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Apr 2024",
+   "Rev_Var_pct": -0.16,
+   "Opex_Var_pct": -4.59
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "May 2024",
+   "Rev_Var_pct": -1.49,
+   "Opex_Var_pct": -1.63
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jun 2024",
+   "Rev_Var_pct": -2.28,
+   "Opex_Var_pct": -3.89
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jul 2024",
+   "Rev_Var_pct": -1.94,
+   "Opex_Var_pct": -9.05
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Sep 2024",
+   "Rev_Var_pct": -0.12,
+   "Opex_Var_pct": -2.96
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Nov 2024",
+   "Rev_Var_pct": -0.87,
+   "Opex_Var_pct": -5.79
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Dec 2024",
+   "Rev_Var_pct": -4.27,
+   "Opex_Var_pct": -4.63
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Feb 2025",
+   "Rev_Var_pct": -2.18,
+   "Opex_Var_pct": -2.86
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Mar 2025",
+   "Rev_Var_pct": -2.12,
+   "Opex_Var_pct": -5.71
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Apr 2025",
+   "Rev_Var_pct": -0.62,
+   "Opex_Var_pct": -5.23
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "May 2025",
+   "Rev_Var_pct": -2.16,
+   "Opex_Var_pct": -0.07
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jun 2025",
+   "Rev_Var_pct": -3.94,
+   "Opex_Var_pct": -4.63
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Jul 2025",
+   "Rev_Var_pct": -4.4,
+   "Opex_Var_pct": -3.9
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Aug 2025",
+   "Rev_Var_pct": -4.04,
+   "Opex_Var_pct": -4.21
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Sep 2025",
+   "Rev_Var_pct": -7.89,
+   "Opex_Var_pct": -4.64
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Oct 2025",
+   "Rev_Var_pct": -1.07,
+   "Opex_Var_pct": -4.05
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Nov 2025",
+   "Rev_Var_pct": -0.72,
+   "Opex_Var_pct": -3.95
+  },
+  {
+   "Branch": "Mukono",
+   "Month": "Dec 2025",
+   "Rev_Var_pct": -3.21,
+   "Opex_Var_pct": -1.32
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jan 2024",
+   "Rev_Var_pct": -3.14,
+   "Opex_Var_pct": -7.0
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Feb 2024",
+   "Rev_Var_pct": -1.4,
+   "Opex_Var_pct": -4.71
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Mar 2024",
+   "Rev_Var_pct": -3.84,
+   "Opex_Var_pct": -9.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Apr 2024",
+   "Rev_Var_pct": -3.13,
+   "Opex_Var_pct": -10.09
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "May 2024",
+   "Rev_Var_pct": -5.92,
+   "Opex_Var_pct": -3.51
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jun 2024",
+   "Rev_Var_pct": -7.81,
+   "Opex_Var_pct": -2.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Aug 2024",
+   "Rev_Var_pct": -3.78,
+   "Opex_Var_pct": -3.47
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Sep 2024",
+   "Rev_Var_pct": -3.26,
+   "Opex_Var_pct": -5.9
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Oct 2024",
+   "Rev_Var_pct": -3.83,
+   "Opex_Var_pct": -1.78
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Nov 2024",
+   "Rev_Var_pct": -6.82,
+   "Opex_Var_pct": -7.61
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Dec 2024",
+   "Rev_Var_pct": -5.27,
+   "Opex_Var_pct": -1.8
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jan 2025",
+   "Rev_Var_pct": -3.36,
+   "Opex_Var_pct": -3.01
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Feb 2025",
+   "Rev_Var_pct": -6.81,
+   "Opex_Var_pct": -0.27
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Mar 2025",
+   "Rev_Var_pct": -1.78,
+   "Opex_Var_pct": -6.25
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Apr 2025",
+   "Rev_Var_pct": -1.75,
+   "Opex_Var_pct": -2.04
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "May 2025",
+   "Rev_Var_pct": -3.38,
+   "Opex_Var_pct": -1.66
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jun 2025",
+   "Rev_Var_pct": -8.36,
+   "Opex_Var_pct": -5.72
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Jul 2025",
+   "Rev_Var_pct": -0.67,
+   "Opex_Var_pct": -0.61
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Aug 2025",
+   "Rev_Var_pct": -5.59,
+   "Opex_Var_pct": -1.47
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Sep 2025",
+   "Rev_Var_pct": -0.39,
+   "Opex_Var_pct": -6.1
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Oct 2025",
+   "Rev_Var_pct": -4.1,
+   "Opex_Var_pct": -2.86
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Nov 2025",
+   "Rev_Var_pct": -4.16,
+   "Opex_Var_pct": -6.37
+  },
+  {
+   "Branch": "Jinja",
+   "Month": "Dec 2025",
+   "Rev_Var_pct": -7.11,
+   "Opex_Var_pct": -6.94
+  }
+ ],
+ "variance_quarter": [
+  {
+   "Q": "2024Q1",
+   "rv": -7140288,
+   "br": 2102000469,
+   "ov": -6196573,
+   "bo": 418303235,
+   "rev_pct": -0.34,
+   "opex_pct": -1.481
+  },
+  {
+   "Q": "2024Q2",
+   "rv": -3021746,
+   "br": 2185189861,
+   "ov": -1777573,
+   "bo": 449413095,
+   "rev_pct": -0.138,
+   "opex_pct": -0.396
+  },
+  {
+   "Q": "2024Q3",
+   "rv": 17771205,
+   "br": 1920285280,
+   "ov": -2710941,
+   "bo": 386041730,
+   "rev_pct": 0.925,
+   "opex_pct": -0.702
+  },
+  {
+   "Q": "2024Q4",
+   "rv": -586936,
+   "br": 2019965933,
+   "ov": -5485296,
+   "bo": 417881215,
+   "rev_pct": -0.029,
+   "opex_pct": -1.313
+  },
+  {
+   "Q": "2025Q1",
+   "rv": -270445,
+   "br": 2207752335,
+   "ov": -1350557,
+   "bo": 456324492,
+   "rev_pct": -0.012,
+   "opex_pct": -0.296
+  },
+  {
+   "Q": "2025Q2",
+   "rv": -2598489,
+   "br": 2259394549,
+   "ov": -4234654,
+   "bo": 467209825,
+   "rev_pct": -0.115,
+   "opex_pct": -0.906
+  },
+  {
+   "Q": "2025Q3",
+   "rv": -10400974,
+   "br": 2024619512,
+   "ov": -6971518,
+   "bo": 394885941,
+   "rev_pct": -0.514,
+   "opex_pct": -1.765
+  },
+  {
+   "Q": "2025Q4",
+   "rv": -96841,
+   "br": 2095760171,
+   "ov": -1587246,
+   "bo": 429040799,
+   "rev_pct": -0.005,
+   "opex_pct": -0.37
+  }
+ ],
+ "company_variance": {
+  "rev_var": -6344514.0,
+  "rev_pct": -0.03773134720503493,
+  "opex_var": -30314358.0,
+  "opex_pct": -0.8866179712915192
+ },
+ "appraisal": [
+  {
+   "Project_ID": "P01",
+   "Project": "Warehouse Automation",
+   "Investment": 520000000,
+   "Rate": 0.14,
+   "PV_inflows": 658081638.511641,
+   "NPV": 138081638.511641,
+   "PI": 1.265542,
+   "IRR": 0.232778,
+   "IRR_minus_rate": 0.092778,
+   "Payback_yrs": 3.128205,
+   "Disc_Payback_yrs": 4.155986,
+   "NPV_noTV": 80951085.432062,
+   "IRR_noTV": 0.199098,
+   "MIRR": 0.194979,
+   "NPV_at_common_14pct": 138081638.511641,
+   "Total_undiscounted_inflow": 1005000000,
+   "NPV_rate_plus2": 103815912.263131,
+   "NPV_cf_minus10": 72273474.660477,
+   "Breakeven_cf_drop_pct": 20.982448
+  },
+  {
+   "Project_ID": "P02",
+   "Project": "E-commerce Platform",
+   "Investment": 360000000,
+   "Rate": 0.13,
+   "PV_inflows": 481813231.707435,
+   "NPV": 121813231.707435,
+   "PI": 1.33837,
+   "IRR": 0.242787,
+   "IRR_minus_rate": 0.112787,
+   "Payback_yrs": 3.1,
+   "Disc_Payback_yrs": 4.00252,
+   "NPV_noTV": 86533835.867471,
+   "IRR_noTV": 0.215724,
+   "MIRR": 0.197826,
+   "NPV_at_common_14pct": 108613244.881177,
+   "Total_undiscounted_inflow": 720000000,
+   "NPV_rate_plus2": 95957661.050693,
+   "NPV_cf_minus10": 73631908.536691,
+   "Breakeven_cf_drop_pct": 25.282251
+  },
+  {
+   "Project_ID": "P03",
+   "Project": "Branch Expansion",
+   "Investment": 680000000,
+   "Rate": 0.16,
+   "PV_inflows": 602472227.421292,
+   "NPV": -77527772.578708,
+   "PI": 0.885989,
+   "IRR": 0.116875,
+   "IRR_minus_rate": -0.043125,
+   "Payback_yrs": 4.166667,
+   "Disc_Payback_yrs": NaN,
+   "NPV_noTV": -139422464.582555,
+   "IRR_noTV": 0.075075,
+   "MIRR": 0.132253,
+   "NPV_at_common_14pct": -43344169.092131,
+   "Total_undiscounted_inflow": 985000000,
+   "NPV_rate_plus2": -108975421.494241,
+   "NPV_cf_minus10": -137774995.320837,
+   "Breakeven_cf_drop_pct": -12.868273
+  }
+ ],
+ "cash_schedule": {
+  "Warehouse Automation": {
+   "cfs": [
+    -520000000,
+    145000000,
+    165000000,
+    185000000,
+    195000000,
+    315000000
+   ],
+   "pv": [
+    -520000000.0,
+    127192982.0,
+    126962142.0,
+    124869730.0,
+    115455654.0,
+    163601129.0
+   ]
+  },
+  "E-commerce Platform": {
+   "cfs": [
+    -360000000,
+    95000000,
+    115000000,
+    135000000,
+    150000000,
+    225000000
+   ],
+   "pv": [
+    -360000000.0,
+    84070796.0,
+    90061869.0,
+    93561772.0,
+    91997809.0,
+    122120986.0
+   ]
+  },
+  "Branch Expansion": {
+   "cfs": [
+    -680000000,
+    130000000,
+    150000000,
+    175000000,
+    190000000,
+    340000000
+   ],
+   "pv": [
+    -680000000.0,
+    112068966.0,
+    111474435.0,
+    112115093.0,
+    104935309.0,
+    161878425.0
+   ]
+  }
+ },
+ "assets_perf": [
+  {
+   "index": "Equity fund",
+   "mean_pct": 1.20003,
+   "sd_pct": 5.96915,
+   "min_pct": -10.648,
+   "max_pct": 15.842,
+   "neg_months": 18.0,
+   "excess_mean_pct": 0.92375,
+   "sharpe_m": 0.15482,
+   "sharpe_simple": 0.15475,
+   "ann_return_pct": 13.11812,
+   "ann_sd_pct": 20.67773,
+   "cum_return_pct": 44.74265,
+   "max_drawdown_pct": -12.27894
+  },
+  {
+   "index": "Govt bond fund",
+   "mean_pct": 0.44953,
+   "sd_pct": 1.29787,
+   "min_pct": -2.725,
+   "max_pct": 3.09,
+   "neg_months": 12.0,
+   "excess_mean_pct": 0.17325,
+   "sharpe_m": 0.13405,
+   "sharpe_simple": 0.13349,
+   "ann_return_pct": 5.42685,
+   "ann_sd_pct": 4.49596,
+   "cum_return_pct": 17.18006,
+   "max_drawdown_pct": -4.205
+  },
+  {
+   "index": "T-bill fund",
+   "mean_pct": 0.30019,
+   "sd_pct": 0.46993,
+   "min_pct": -1.08,
+   "max_pct": 1.174,
+   "neg_months": 9.0,
+   "excess_mean_pct": 0.02392,
+   "sharpe_m": 0.05088,
+   "sharpe_simple": 0.05089,
+   "ann_return_pct": 3.64913,
+   "ann_sd_pct": 1.6279,
+   "cum_return_pct": 11.35172,
+   "max_drawdown_pct": -1.10301
+  },
+  {
+   "index": "Real estate fund",
+   "mean_pct": 0.64981,
+   "sd_pct": 2.74225,
+   "min_pct": -4.661,
+   "max_pct": 5.59,
+   "neg_months": 14.0,
+   "excess_mean_pct": 0.37353,
+   "sharpe_m": 0.13605,
+   "sharpe_simple": 0.13621,
+   "ann_return_pct": 7.61315,
+   "ann_sd_pct": 9.49942,
+   "cum_return_pct": 24.62238,
+   "max_drawdown_pct": -12.53397
+  },
+  {
+   "index": "P1_Growth",
+   "mean_pct": 0.79488,
+   "sd_pct": 2.96767,
+   "min_pct": -4.3713,
+   "max_pct": 7.545,
+   "neg_months": 13.0,
+   "excess_mean_pct": 0.5186,
+   "sharpe_m": 0.17484,
+   "sharpe_simple": 0.17475,
+   "ann_return_pct": 9.41557,
+   "ann_sd_pct": 10.28031,
+   "cum_return_pct": 30.98978,
+   "max_drawdown_pct": -6.30418
+  },
+  {
+   "index": "P2_Defensive",
+   "mean_pct": 0.53988,
+   "sd_pct": 1.37948,
+   "min_pct": -2.56585,
+   "max_pct": 3.4816,
+   "neg_months": 11.0,
+   "excess_mean_pct": 0.2636,
+   "sharpe_m": 0.19142,
+   "sharpe_simple": 0.19109,
+   "ann_return_pct": 6.55707,
+   "ann_sd_pct": 4.77865,
+   "cum_return_pct": 20.98926,
+   "max_drawdown_pct": -3.43061
+  }
+ ],
+ "asset_corr": {
+  "Equity fund": {
+   "Equity fund": 1.0,
+   "Govt bond fund": 0.249,
+   "T-bill fund": -0.2057,
+   "Real estate fund": 0.5063
+  },
+  "Govt bond fund": {
+   "Equity fund": 0.249,
+   "Govt bond fund": 1.0,
+   "T-bill fund": 0.6659,
+   "Real estate fund": 0.2059
+  },
+  "T-bill fund": {
+   "Equity fund": -0.2057,
+   "Govt bond fund": 0.6659,
+   "T-bill fund": 1.0,
+   "Real estate fund": 0.0544
+  },
+  "Real estate fund": {
+   "Equity fund": 0.5063,
+   "Govt bond fund": 0.2059,
+   "T-bill fund": 0.0544,
+   "Real estate fund": 1.0
+  }
+ },
+ "weights": {
+  "P1_Growth": {
+   "Equity fund": 0.4,
+   "Govt bond fund": 0.2,
+   "T-bill fund": 0.1,
+   "Real estate fund": 0.3
+  },
+  "P2_Defensive": {
+   "Equity fund": 0.15,
+   "Govt bond fund": 0.35,
+   "T-bill fund": 0.35,
+   "Real estate fund": 0.15
+  }
+ },
+ "diversification": {
+  "P1_Growth": {
+   "sd_portfolio_pct": 2.967669989268744,
+   "weighted_avg_sd_pct": 3.516900064805443,
+   "diversification_reduction_pct": 15.616880361002872,
+   "risk_contrib_pct": {
+    "Equity fund": 77.51,
+    "Govt bond fund": 3.11,
+    "T-bill fund": -0.12,
+    "Real estate fund": 19.5
+   }
+  },
+  "P2_Defensive": {
+   "sd_portfolio_pct": 1.3794784331894863,
+   "weighted_avg_sd_pct": 1.9254410636968244,
+   "diversification_reduction_pct": 28.355198234896694,
+   "risk_contrib_pct": {
+    "Equity fund": 55.66,
+    "Govt bond fund": 20.8,
+    "T-bill fund": 2.64,
+    "Real estate fund": 20.9
+   }
+  }
+ },
+ "rf_mean_pct": 0.2762777777777778,
+ "sharpe_diff_test": {
+  "z": -0.29027985549643165,
+  "p": 0.7716021486825513
+ }
+}

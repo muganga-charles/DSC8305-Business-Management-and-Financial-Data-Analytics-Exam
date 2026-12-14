@@ -1,0 +1,4 @@
+pair,n,pearson_r,ci_low,ci_high,pearson_p,r_squared,spearman_rho,spearman_p,kendall_tau,kendall_p
+Visits_Per_Month vs Average_Monthly_Spending_UGX,800,0.5482,0.4978,0.5949,0.0,0.3005,0.5431,0.0,0.4071,0.0
+Visits_Per_Month vs Satisfaction_Score,780,0.226,0.1584,0.2916,0.0,0.0511,0.2395,0.0,0.1998,0.0
+Satisfaction_Score vs Average_Monthly_Spending_UGX,780,0.3813,0.3196,0.4397,0.0,0.1454,0.3684,0.0,0.2867,0.0

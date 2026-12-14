@@ -1,0 +1,4 @@
+Customer,Age,Customer_Tenure_Months,Visits_Per_Month,Satisfaction_Score,Complaints,Loyalty_Member,Customer_Type,linear_predictor,p_churn,ci_low,ci_high,rank,flag_at_opt_threshold
+A,25,6,2,2,2,No,Occasional,1.5473628749279584,0.8245325226346885,0.6834012977256473,0.9109490718575781,1,True
+B,40,36,5,4,0,Yes,Premium,-2.963153221709325,0.04911852248797538,0.026371067611953132,0.08968038668602832,3,False
+C,55,12,2,2,3,No,Regular,1.2673196056555742,0.7802835633393618,0.5819850644401372,0.9005823180307233,2,True

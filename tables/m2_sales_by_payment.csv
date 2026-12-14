@@ -1,0 +1,5 @@
+Payment_Method,txn,revenue,default_rate,fraud_rate,dpd,txn_share_pct
+Card,1360,234031312,0.0,0.015,0.0,22.667
+Cash,1344,228214162,0.0,0.015,0.0,22.4
+Credit,1056,189192482,0.095,0.01,7.802,17.6
+Mobile Money,2240,406758942,0.0,0.011,0.0,37.333

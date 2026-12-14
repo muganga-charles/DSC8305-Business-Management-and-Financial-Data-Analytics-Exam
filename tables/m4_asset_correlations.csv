@@ -1,0 +1,5 @@
+,Equity fund,Govt bond fund,T-bill fund,Real estate fund
+Equity fund,1.0,0.249,-0.206,0.506
+Govt bond fund,0.249,1.0,0.666,0.206
+T-bill fund,-0.206,0.666,1.0,0.054
+Real estate fund,0.506,0.206,0.054,1.0

@@ -1,0 +1,4 @@
+Customer_Type,n,mean_spend,median_spend,visits,satisfaction,churn_rate
+Occasional,278,132594.011,132316.5,3.183,3.852,0.259
+Regular,383,138762.742,138500.0,3.238,3.819,0.188
+Premium,139,177309.302,169864.0,3.597,4.038,0.194
